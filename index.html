@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>البيك أونلاين</title>
+  
+  <link rel="icon" type="image/svg+xml" href="https://upload.wikimedia.org/wikipedia/ar/a/a1/Albaik_logo.svg">
+
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- ═══════════ LANDING ═══════════ -->
+<div id="v-landing" class="view active">
+
+  <div class="carousel-wrap">
+    <div class="carousel-viewport">
+      <div class="carousel-track" id="cTrack">
+
+        <!-- SLIDE 1 – البيك الرسمي -->
+        <div class="c-slide" onclick="window.open('https://www.albaik.com/','_blank')">
+          <div class="c-bg" style="background-image:url('https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?w=900&q=80');"></div>
+          <div class="c-content">
+            <div class="c-text">
+              <div class="c-title">تطبيق البيك الرسمي</div>
+              <div class="c-sub">اطلب مباشرة من الموقع الرسمي للبيك</div>
+              <button class="c-btn" style="background:#ED1C24;" onclick="event.stopPropagation();window.open('https://www.albaik.com/','_blank')">اطلب الآن</button>
+            </div>
+            <div class="c-logo-wrap" style="background:#ED1C24;">
+              <img src="https://upload.wikimedia.org/wikipedia/ar/a/a1/Albaik_logo.svg" alt="البيك">
+            </div>
+          </div>
+        </div>
+
+        <!-- SLIDE 2 – هنقرستيشن -->
+        <div class="c-slide" onclick="window.open('https://hungerstation.com/sa-ar/restaurants','_blank')">
+          <div class="c-bg" style="background-image:url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=900&q=80');"></div>
+          <div class="c-content">
+            <div class="c-text">
+              <div class="c-title">هنقرستيشن</div>
+              <div class="c-sub">توصيل سريع لوجبات البيك اللذيذة</div>
+              <button class="c-btn" style="background:#F5A200;" onclick="event.stopPropagation();window.open('https://hungerstation.com/sa-ar/restaurants','_blank')">اطلب الآن</button>
+            </div>
+            <div class="c-logo-wrap" style="background:#FFC107;">
+              <div style="width:100%;height:100%;background:#FFC107;display:flex;align-items:center;justify-content:center;">
+                <span style="font-size:48px;font-weight:900;color:#5D3A00;line-height:1;">H</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SLIDE 3 – نينجا -->
+        <div class="c-slide" onclick="window.open('https://ananinja.com/sa/ar','_blank')">
+          <div class="c-bg" style="background-image:url('https://images.unsplash.com/photo-1550547660-d9450f859349?w=900&q=80');"></div>
+          <div class="c-content">
+            <div class="c-text">
+              <div class="c-title">نينجا</div>
+              <div class="c-sub">وجبات البيك بضغطة زر مع نينجا</div>
+              <button class="c-btn" style="background:#00B4D8;" onclick="event.stopPropagation();window.open('https://ananinja.com/sa/ar','_blank')">اطلب الآن</button>
+            </div>
+            <div class="c-logo-wrap" style="background:#000;">
+              <div style="width:100%;height:100%;background:#000;display:flex;align-items:center;justify-content:center;">
+                <span style="font-size:44px;font-weight:900;color:#00BCD4;font-style:italic;line-height:1;">n</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SLIDE 4 – جاهز -->
+        <div class="c-slide" onclick="window.open('https://jahez.net/','_blank')">
+          <div class="c-bg" style="background-image:url('https://images.unsplash.com/photo-1561758033-48d52648ae8b?w=900&q=80');"></div>
+          <div class="c-content">
+            <div class="c-text">
+              <div class="c-title">جاهز</div>
+              <div class="c-sub">اطلب البيك مع جاهز وانتظر التوصيل</div>
+              <button class="c-btn" style="background:#C62828;" onclick="event.stopPropagation();window.open('https://jahez.net/','_blank')">اطلب الآن</button>
+            </div>
+            <div class="c-logo-wrap" style="background:#fff;padding:6px;">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/f/f4/%D8%AC%D8%A7%D9%87%D8%B2_-_Jahez.svg" alt="جاهز" style="border-radius:10px;">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <button class="c-arrow c-arrow-right" onclick="carouselMove(1)" aria-label="التالي">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
+    <button class="c-arrow c-arrow-left" onclick="carouselMove(-1)" aria-label="السابق">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
+
+    <div class="c-dots" id="cDots">
+      <button class="c-dot active" onclick="carouselGo(0)"></button>
+      <button class="c-dot" onclick="carouselGo(1)"></button>
+      <button class="c-dot" onclick="carouselGo(2)"></button>
+      <button class="c-dot" onclick="carouselGo(3)"></button>
+    </div>
+  </div>
+
+  <div class="landing-inner">
+    <div class="logo-circle">
+      <img src="https://upload.wikimedia.org/wikipedia/ar/a/a1/Albaik_logo.svg" alt="شعار البيك">
+    </div>
+    <h1 class="landing-title">البيك يهنئكم</h1>
+    <p class="landing-sub">أهلاً بك في عالم المقرمش واللذيذ</p>
+    <button class="btn-enter" onclick="show('main')">
+      دخول الموقع
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ED1C24" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+    </button>
+  </div>
+</div>
+
+<!-- ═══════════ MAIN ═══════════ -->
+<div id="v-main" class="view">
+  <div style="padding:24px;overflow-y:auto;min-height:100%;">
+    <nav class="nav-bar">
+      <div class="nav-logo">
+        <div class="nav-logo-img"><img src="https://upload.wikimedia.org/wikipedia/ar/a/a1/Albaik_logo.svg" alt="البيك"></div>
+        <span class="nav-title">البيك أونلاين</span>
+      </div>
+      <button class="btn-close" onclick="show('landing')">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </nav>
+    <div class="cards-grid">
+      <div class="main-card" onclick="show('branches')">
+        <div class="card-icon">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div class="card-title">فروع البيك</div>
+        <div class="card-desc">اكتشف فروعنا المنتشرة في أنحاء المملكة والخليج</div>
+        <div class="card-arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg></div>
+      </div>
+      <div class="main-card highlight" onclick="show('order')">
+        <div class="card-icon">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        </div>
+        <div class="card-title">اطلب الآن</div>
+        <div class="card-desc">اطلب وجبتك المفضلة عبر منصاتنا المعتمدة</div>
+        <div class="card-arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg></div>
+      </div>
+    </div>
+    <footer>جميع الحقوق محفوظة لمطاعم البيك © 2026</footer>
+  </div>
+  <button class="btn-locate" onclick="document.getElementById('locate-dialog').classList.add('open')">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+    تحديد أقرب فرع
+  </button>
+</div>
+
+<!-- ═══════════ DIALOG ═══════════ -->
+<div id="locate-dialog" class="dialog-overlay" onclick="if(event.target===this)this.classList.remove('open')">
+  <div class="dialog-box">
+    <button class="dialog-close" onclick="document.getElementById('locate-dialog').classList.remove('open')">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#999" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <div class="dialog-icon">
+      <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+    </div>
+    <h2 class="dialog-title">أين أنت الآن؟</h2>
+    <p class="dialog-sub">سنعرض لك أقرب فروع البيك إليك</p>
+    <form onsubmit="searchLocation(event)">
+      <input id="loc-input" class="dialog-input" placeholder="اكتب مدينتك أو حيك (مثلاً: الرياض حي الملقا)..."/>
+      <button type="submit" class="btn-search">بحث في الخريطة</button>
+    </form>
+  </div>
+</div>
+
+<!-- ═══════════ ORDER ═══════════ -->
+<div id="v-order" class="view">
+  <div class="order-header">
+    <h2 class="order-title">اطلب الآن عبر:</h2>
+    <button class="btn-close" onclick="show('main')" style="background:rgba(255,255,255,0.15);">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="platforms-grid">
+
+    <button class="platform-btn" style="background:#CC0000;" onclick="window.open('https://www.albaik.com/','_blank')">
+      <div style="display:flex;align-items:center;gap:14px;">
+        <div class="platform-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><line x1="7" y1="2" x2="7" y2="22"/><path d="M21 15V2a5 5 0 0 0-5 5v6h3m0 0v9"/></svg>
+        </div>
+        <div>
+          <div class="platform-name">تطبيق البيك الرسمي</div>
+          <div class="platform-en">Albaik Official App</div>
+        </div>
+      </div>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+    </button>
+
+    <button class="platform-btn" style="background:#FFC300;" onclick="window.open('https://hungerstation.com/sa-ar/restaurants','_blank')">
+      <div style="display:flex;align-items:center;gap:14px;">
+        <div class="platform-icon" style="background:rgba(0,0,0,0.12);">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3B2000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17H3a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v9a2 2 0 0 1-2 2h-1"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>
+        </div>
+        <div>
+          <div class="platform-name" style="color:#3B2000;">هنقرستيشن</div>
+          <div class="platform-en" style="color:#3B2000;opacity:0.7;">Hungerstation</div>
+        </div>
+      </div>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3B2000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+    </button>
+
+    <button class="platform-btn" style="background:#00B4D8;" onclick="window.open('https://ananinja.com/sa/ar','_blank')">
+      <div style="display:flex;align-items:center;gap:14px;">
+        <div class="platform-icon" style="background:rgba(0,0,0,0.18);">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        </div>
+        <div>
+          <div class="platform-name">نينجا</div>
+          <div class="platform-en">Ninja</div>
+        </div>
+      </div>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+    </button>
+
+    <button class="platform-btn" style="background:#E63946;" onclick="window.open('https://jahez.net/','_blank')">
+      <div style="display:flex;align-items:center;gap:14px;">
+        <div class="platform-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div>
+          <div class="platform-name">جاهز</div>
+          <div class="platform-en">Jahez</div>
+        </div>
+      </div>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+    </button>
+
+  </div>
+</div>
+
+<!-- ═══════════ BRANCHES ═══════════ -->
+<div id="v-branches" class="view">
+  <div class="branches-header">
+    <div class="branches-title-wrap">
+      <div class="branches-icon">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      </div>
+      <h2 class="branches-title">قائمة الفروع</h2>
+    </div>
+    <button class="btn-close" onclick="show('main')" style="background:rgba(255,255,255,0.15);width:52px;height:52px;">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="branches-grid">
+    <div class="branch-card">
+      <div class="branch-card-top">
+        <div class="branch-country">المملكة العربية السعودية</div>
+        <div class="branch-badge">120+ فرع</div>
+      </div>
+      <div class="cities-wrap">
+        <span class="city-pill">جدة</span><span class="city-pill">مكة المكرمة</span>
+        <span class="city-pill">المدينة المنورة</span><span class="city-pill">الرياض</span>
+        <span class="city-pill">القصيم</span><span class="city-pill">تبوك</span>
+        <span class="city-pill">الدمام</span><span class="city-pill">الخرج</span>
+      </div>
+      <button class="btn-map" onclick="window.open('https://www.google.com/maps/search/?api=1&query=البيك+المملكة+العربية+السعودية','_blank')">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+        عرض في الخريطة
+      </button>
+    </div>
+    <div class="branch-card">
+      <div class="branch-card-top">
+        <div class="branch-country">البحرين</div>
+        <div class="branch-badge">1 فرع</div>
+      </div>
+      <div class="cities-wrap"><span class="city-pill">المنامة (سيتي سنتر)</span></div>
+      <button class="btn-map" onclick="window.open('https://www.google.com/maps/search/?api=1&query=البيك+البحرين','_blank')">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+        عرض في الخريطة
+      </button>
+    </div>
+    <div class="branch-card">
+      <div class="branch-card-top">
+        <div class="branch-country">الإمارات العربية المتحدة</div>
+        <div class="branch-badge">2 فرع</div>
+      </div>
+      <div class="cities-wrap">
+        <span class="city-pill">دبي مول</span><span class="city-pill">مول الإمارات</span>
+      </div>
+      <button class="btn-map" onclick="window.open('https://www.google.com/maps/search/?api=1&query=البيك+الإمارات','_blank')">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+        عرض في الخريطة
+      </button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
